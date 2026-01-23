@@ -2,7 +2,7 @@ package com.example.lokalmusic.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-// Mume brand colors
+// colors
 val MumeOrange = Color(0xFFFF7A00)
 val MumeOrangeDark = Color(0xFFFF8C1A)
 

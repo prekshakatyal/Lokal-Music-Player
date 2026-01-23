@@ -8,11 +8,11 @@ data class Song(
     val duration: Int,
     val image: List<Image>?,
     val downloadUrl: List<DownloadUrl>?,
-    val artists: Artists?  // Changed from primaryArtists
+    val artists: Artists?
 )
 
 data class Artists(
-    val primary: List<Artist>?  // This matches the API structure
+    val primary: List<Artist>?
 )
 
 data class Artist(

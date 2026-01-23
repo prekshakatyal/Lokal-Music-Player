@@ -3,24 +3,25 @@ package com.example.lokalmusic
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.runtime.*
+import androidx.compose.material3.Text
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
 import androidx.lifecycle.viewmodel.compose.viewModel
+import com.example.lokalmusic.ui.artists.ArtistDetailsScreen
+import com.example.lokalmusic.ui.artists.ArtistsScreen
 import com.example.lokalmusic.ui.home.HomeScreen
+import com.example.lokalmusic.ui.navigation.BottomNavBar
 import com.example.lokalmusic.ui.player.MiniPlayer
 import com.example.lokalmusic.ui.player.PlayerScreen
-import com.example.lokalmusic.viewmodel.MusicViewModel
-import androidx.compose.runtime.*
-import androidx.compose.foundation.layout.*
-import com.example.lokalmusic.ui.navigation.BottomNavBar
-import com.example.lokalmusic.ui.artists.ArtistsScreen
-import com.example.lokalmusic.ui.artists.ArtistDetailsScreen
-import androidx.compose.foundation.layout.*
-import androidx.compose.material3.Text
-import androidx.compose.ui.Modifier
-import androidx.compose.runtime.*
 import com.example.lokalmusic.ui.theme.LokalMusicTheme
+import com.example.lokalmusic.viewmodel.MusicViewModel
 
 
 class MainActivity : ComponentActivity() {
@@ -80,7 +81,7 @@ class MainActivity : ComponentActivity() {
                         }
                     }
 
-                    // MINI PLAYER (only when NOT in full player)
+                    // MINI PLAYER
                     if (!showPlayer && currentSong != null) {
                         MiniPlayer(
                             viewModel = musicViewModel,

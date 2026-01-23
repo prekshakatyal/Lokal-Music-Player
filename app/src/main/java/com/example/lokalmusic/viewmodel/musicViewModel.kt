@@ -72,7 +72,7 @@ class MusicViewModel(application: Application) : AndroidViewModel(application) {
     private val prefs = application.getSharedPreferences("player_prefs", Context.MODE_PRIVATE)
 
 
-    // -------------------- ARTISTS (🔥 FIXED) --------------------
+    // -------------------- ARTISTS --------------------
 
     val artists = songs
         .map { list ->
